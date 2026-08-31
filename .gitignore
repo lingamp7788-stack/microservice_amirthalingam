@@ -1,0 +1,27 @@
+# Maven & Build artifacts
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node & Frontend dependencies
+node_modules/
+dist/
+build/
+.npm
+.eslintcache
+
+# IDE & Editor files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS / Temporary files
+Thumbs.db
+.DS_Store
+*.log
+*.tmp
